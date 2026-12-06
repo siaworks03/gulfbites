@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" fill="#4a0e11">
+  <defs>
+    <g id="camel">
+      <path d="M8 46 C8 38 16 35 26 36 C30 36 32 24 40 24 C48 24 48 36 56 36 C62 36 64 30 66 24 C68 16 70 10 76 8 C80 6 86 8 90 12 L95 17 C95 20 92 21 89 20 L83 19 C81 22 80 26 78 32 C76 40 72 48 68 53 L64 57 L10 57Z"/>
+      <path d="M12 54h6l-1 38h-5zM24 54h6l1 38h-5zM50 54h6l-1 38h-5zM62 54h6l2 38h-5z"/>
+      <path d="M9 42 C3 46 3 56 6 64" fill="none" stroke="#4a0e11" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#camel" transform="translate(6 4) scale(.82)"/>
+  <use href="#camel" transform="translate(112 8) scale(.82)"/>
+  <use href="#camel" transform="translate(218 4) scale(.82)"/>
+  <path d="M322 22a7 7 0 1 1 .1 0zM317 32 C314 44 314 62 316 82 L313 96 M317 32 C326 36 330 46 330 60 L331 96 M323 52 C330 50 338 48 346 46" fill="none" stroke="#4a0e11" stroke-width="6" stroke-linecap="round"/>
+  <path d="M345 44 L345 100" stroke="#4a0e11" stroke-width="3"/>
+</svg>
